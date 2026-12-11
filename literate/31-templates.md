@@ -123,7 +123,7 @@ draft: a reader should not take the archive's form as settled.
     <!-- in the footer of the home page: -->
     <footer>
       <p>{{count}} documents · updated {{updated}} ·
-      made with <a href="https://github.com/opensheaf/opensheaf-py">opensheaf-py</a> ·
+      made with the <a href="https://opensheaf.org/tools.html">OpenSheaf tools</a> ·
       format <a href="https://opensheaf.org">OpenSheaf 0.2</a> (a draft, which may still change)</p>
       <p><a href="https://opensheaf.org/explorer/?url={{base_url}}">Explore and verify this archive</a>
       with the OpenSheaf Explorer, in the browser</p>
@@ -187,7 +187,7 @@ The landing page of a document receives, besides `{{archive_name}}`,
     </main>
     <footer>
       <p>An <a href="https://opensheaf.org">OpenSheaf</a> archive (format 0.2, a draft, which may still change) ·
-      made with <a href="https://github.com/opensheaf/opensheaf-py">opensheaf-py</a></p>
+      made with the <a href="https://opensheaf.org/tools.html">OpenSheaf tools</a></p>
     </footer>
     </body>
     </html>
@@ -297,7 +297,7 @@ receives the placeholders of a landing page that a collection has
     </main>
     <footer>
       <p>An <a href="https://opensheaf.org">OpenSheaf</a> archive (format 0.2, a draft, which may still change) ·
-      made with <a href="https://github.com/opensheaf/opensheaf-py">opensheaf-py</a></p>
+      made with the <a href="https://opensheaf.org/tools.html">OpenSheaf tools</a></p>
     </footer>
     </body>
     </html>
@@ -348,7 +348,7 @@ The page of an owner, at `owner/<owner>/`, receives `{{root}}` (here
     </main>
     <footer>
       <p>An <a href="https://opensheaf.org">OpenSheaf</a> archive (format 0.2, a draft, which may still change) ·
-      made with <a href="https://github.com/opensheaf/opensheaf-py">opensheaf-py</a></p>
+      made with the <a href="https://opensheaf.org/tools.html">OpenSheaf tools</a></p>
     </footer>
     </body>
     </html>
@@ -372,7 +372,7 @@ quiet tones only say a state: green for the current version, red for a
 withdrawal, amber for warnings, among them contested versions.
 
     /* in src/opensheaf/templates/style.css: */
-    /* The default style of an OpenSheaf archive (opensheaf-py); edit freely. */
+    /* The default style of an OpenSheaf archive (the OpenSheaf tools); edit freely. */
     <<the faces of the default style>>
     <<the colours of the default style>>
     <<the page and its type in the default style>>
